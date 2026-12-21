@@ -1,0 +1,7 @@
+requests>=2.31
+psycopg2-binary>=2.9
+pg8000>=1.30
+pandas>=2.2
+seaborn>=0.13
+matplotlib>=3.8
+pytest>=8.0
